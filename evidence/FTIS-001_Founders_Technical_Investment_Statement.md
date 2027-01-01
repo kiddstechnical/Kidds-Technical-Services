@@ -34,19 +34,19 @@ The documented work covers the design, development, testing, documentation, and 
 
 The detailed technical-work ledger remains the source record for dates, descriptions, and hours. This statement summarizes that record; it does not replace it.
 
-## 3. Documented hours
+## 3. Estimated hours
 
 For the covered work period, KTS records the following founder technical investment:
 
 | Measure | Amount |
 |---|---:|
-| Documented founder technical-investment hours | 9,303 hours |
+| Estimated founder technical-investment hours | 9,303 hours |
 | Covered work period | March 23, 2025–December 10, 2026 |
-| Cash compensation paid for the documented contribution | $0.00 |
+| Cash compensation paid for the contribution | $0.00 |
 
-The [detailed timesheet](https://github.com/H4HWV2011/msjarvis-public-docs/blob/main/docs/KTS-detailed_timesheet_2025-2026.md) is the source for these hours. The total continues to grow, and the fullest and most recent timesheet controls. The 1,408 hours after September 10, 2026 are founder-reported and await corroboration.
+The [detailed timesheet](https://github.com/H4HWV2011/msjarvis-public-docs/blob/main/docs/KTS-detailed_timesheet_2025-2026.md) is the source for these hours. The hours are an estimate based on a usual 16-hour schedule, not clocked times. The total continues to grow, and the fullest and most recent timesheet controls. The 1,408 hours after September 10, 2026 are founder-reported and await corroboration.
 
-The documented hours represent founder-contributed labor. They do not establish that any customer, nonprofit, funder, or other counterparty owes KTS or the founder payment for those hours.
+The estimated hours represent founder-contributed labor. They do not establish that any customer, nonprofit, funder, or other counterparty owes KTS or the founder payment for those hours.
 
 ## 4. Intellectual-property and ownership position
 
@@ -66,13 +66,13 @@ The founder's rate is $300 per hour. Each hour is divided into two equal shares:
 | Contribution to Harmony for Hope, Inc. | $150 | 9,303 | $1,395,450 |
 | Total | $300 | 9,303 | $2,790,900 |
 
-> For the limited purpose of recording founder capital, KTS values 9,303 documented founder technical-investment hours at $150 per hour, effective on founder signature, based on the founder's $300 hourly rate and equal split. This amount is contributed founder labor and is subject to the Founder Capital Instrument Agreement, accounting treatment and reviewer approval. It does not establish a general company valuation, cash contribution, accounts receivable, debt obligation, or guaranteed eligible match.
+> For the limited purpose of recording founder capital, KTS values an estimated 9,303 founder technical-investment hours at $150 per hour, effective on founder signature, based on the founder's $300 hourly rate and equal split. This amount is contributed founder labor and is subject to the Founder Capital Instrument Agreement, accounting treatment and reviewer approval. It does not establish a general company valuation, cash contribution, accounts receivable, debt obligation, or guaranteed eligible match.
 
 ### Timing of any return
 
 The founder has agreed to wait until the Phase 4 handover of MountainShares to its member association (the DUNA) is complete. Any return on the founder's investment then comes from KTS, as a set percentage paid over a period of time, under an executed Founder Capital Instrument Agreement. It is not paid as a lump sum.
 
-The 9,303 documented hours are a factual record of founder labor. Any dollar valuation assigned to those hours is purpose-specific and must be assessed under the applicable agreement, accounting treatment, funding rules, tax rules, and legal review.
+The 9,303 hours are an estimated record of founder labor. Any dollar valuation assigned to those hours is purpose-specific and must be assessed under the applicable agreement, accounting treatment, funding rules, tax rules, and legal review.
 
 KTS may use an approved valuation methodology in a specific context, such as a statement of work, grant match analysis, founder-capital record, financing package, or accounting review. KTS will identify the method, rate, effective date, purpose, and approval basis in the document that uses a dollar valuation.
 
@@ -111,7 +111,7 @@ This document is intended as a controlled evidence record and business-planning 
 
 ## 9. Founder attestation
 
-I attest that, to the best of my knowledge, the hours summarized in this statement are derived from the KTS detailed technical-work ledger for the covered period and reflect founder-contributed technical work associated with the ALLIS platform and related KTS foundational materials.
+I attest that, to the best of my knowledge, the hours summarized in this statement are an estimate derived from the KTS detailed technical-work ledger for the covered period and reflect founder-contributed technical work associated with the ALLIS platform and related KTS foundational materials.
 
 I understand that this statement records non-cash founder labor and does not, by itself, create a payment obligation or authorize any transaction, and that its dollar figures are limited to the purpose stated in Section 5.
 
@@ -127,7 +127,7 @@ I understand that this statement records non-cash founder labor and does not, by
 
 | Version | Date | Change |
 |---|---|---|
-| 1.0 | August 20, 2026 | First attested version: 6,067.5 hours, March 23, 2025–May 14, 2026, with no dollar value assigned |
-| 1.1 (draft) | Prepared January 1, 2027 | Covered period extended to December 10, 2026; hours revised to 9,303; $150 investment share of the $300 rate stated; return deferred until after the Phase 4 handover |
+| 1.0 | August 20, 2026 | First attested version: 6,067.5 hours, March 23, 2025–May 14, 2026, with no dollar value assigned. [Signed version 1.0](https://github.com/kiddstechnical/Kidds-Technical-Services/blob/10a14e35a8860684aba89ea03cd00ad37edac153/evidence/FTIS-001_Founders_Technical_Investment_Statement.md) |
+| 1.1 (draft) | Prepared January 1, 2027 | Covered period extended to December 10, 2026; hours revised to 9,303 and described as an estimate; $150 investment share of the $300 rate stated; return deferred until after the Phase 4 handover |
 
 KTS will revise this document only through a dated version update. Any future revision must identify the changed covered period, revised hours, changed valuation treatment, or updated legal/accounting status. The detailed technical-work ledger remains the controlling source record for individual time entries.

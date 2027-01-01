@@ -15,7 +15,7 @@
 
 This notice identifies the source record for FTIS-001 and explains how Kidd's Technical Services will treat founder technical-investment hours and any associated dollar valuation.
 
-This notice is intended to prevent a reader from confusing documented founder labor with revenue, cash, debt, grant match, company value, or an independently verified appraisal.
+This notice is intended to prevent a reader from confusing estimated founder labor with revenue, cash, debt, grant match, company value, or an independently verified appraisal.
 
 ## Controlling source record
 
@@ -30,14 +30,14 @@ KTS will retain the detailed ledger and supporting technical documentation as co
 | Measure | Record |
 |---|---:|
 | Covered work period | March 23, 2025–December 10, 2026 |
-| Documented founder technical-investment hours | 9,303 hours |
+| Estimated founder technical-investment hours | 9,303 hours |
 | Cash compensation recorded for those contributed hours | $0.00 |
 
-The hour total records founder-contributed labor. It does not create a payment obligation for any customer, funder, nonprofit, sponsor, or partner.
+The hour total records founder-contributed labor. The hours are an estimate based on a usual 16-hour schedule, not clocked times. It does not create a payment obligation for any customer, funder, nonprofit, sponsor, or partner.
 
 ## How to read the dollar total in FTIS-001
 
-FTIS-001 version 1.1 values the founder's investment at $150 per hour, which is half of the founder's $300 rate. The total is $1,395,450 for 9,303 hours. That value serves one purpose: recording founder capital. The other $150 per hour is tracked as a contribution to Harmony for Hope.
+FTIS-001 version 1.1 values the founder's investment at $150 per hour, which is half of the founder's $300 rate. The total is $1,395,450 for an estimated 9,303 hours. That value serves one purpose: recording founder capital. The other $150 per hour is tracked as a contribution to Harmony for Hope.
 
 A dollar value is not a single universal fact because the appropriate treatment depends on the purpose for which a reader proposes to use it.
 
@@ -84,7 +84,7 @@ Any KTS document that assigns a dollar value to FTIS-001 hours must state all of
 
 Use this model language:
 
-> For the limited purpose of [purpose], KTS values [number] documented founder technical-investment hours at [rate or methodology], effective [date], based on [approval or source]. This amount is [classification] and is subject to [applicable agreement, funder rule, accounting treatment, or reviewer approval]. It does not establish a general company valuation, cash contribution, accounts receivable, debt obligation, or guaranteed eligible match.
+> For the limited purpose of [purpose], KTS values an estimated [number] founder technical-investment hours at [rate or methodology], effective [date], based on [approval or source]. This amount is [classification] and is subject to [applicable agreement, funder rule, accounting treatment, or reviewer approval]. It does not establish a general company valuation, cash contribution, accounts receivable, debt obligation, or guaranteed eligible match.
 
 ## Use by external reviewers
 
