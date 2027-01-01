@@ -5,9 +5,9 @@
 **Document number:** FTIS-001-SVN  
 **Related document:** FTIS-001 — Founder's Technical Investment Statement  
 **Document owner:** Kidd's Technical Services, LLC (KTS)  
-**Version:** 1.0  
-**Status:** Controlled explanatory notice  
-**Effective date:** August 20, 2026
+**Version:** 1.1 (draft)  
+**Status:** Draft update pending founder signature  
+**Effective date:** On founder signature
 
 ---
 
@@ -15,7 +15,7 @@
 
 This notice identifies the source record for FTIS-001 and explains how Kidd's Technical Services will treat founder technical-investment hours and any associated dollar valuation.
 
-This notice is intended to prevent a reader from confusing documented founder labor with revenue, cash, debt, grant match, company value, or an independently verified appraisal.
+This notice is intended to prevent a reader from confusing estimated founder labor with revenue, cash, debt, grant match, company value, or an independently verified appraisal.
 
 ## Controlling source record
 
@@ -29,15 +29,17 @@ KTS will retain the detailed ledger and supporting technical documentation as co
 
 | Measure | Record |
 |---|---:|
-| Covered work period | March 23, 2025–May 14, 2026 |
-| Documented founder technical-investment hours | 6,067.5 hours |
+| Covered work period | March 23, 2025–December 10, 2026 |
+| Estimated founder technical-investment hours | 9,303 hours |
 | Cash compensation recorded for those contributed hours | $0.00 |
 
-The hour total records founder-contributed labor. It does not create a payment obligation for any customer, funder, nonprofit, sponsor, or partner.
+The hour total records founder-contributed labor. The hours are an estimate based on a usual 16-hour schedule, not clocked times. It does not create a payment obligation for any customer, funder, nonprofit, sponsor, or partner.
 
-## Why no dollar total appears in FTIS-001
+## How to read the dollar total in FTIS-001
 
-KTS records the hours as a factual work record. A dollar value is not a single universal fact because the appropriate treatment depends on the purpose for which a reader proposes to use it.
+FTIS-001 version 1.1 values the founder's investment at $150 per hour, which is half of the founder's $300 rate. The total is $1,395,450 for an estimated 9,303 hours. That value serves one purpose: recording founder capital. The other $150 per hour is tracked as a contribution to Harmony for Hope.
+
+A dollar value is not a single universal fact because the appropriate treatment depends on the purpose for which a reader proposes to use it.
 
 Potential uses can include:
 
@@ -57,7 +59,7 @@ Related controlled documentation has referenced more than one hourly rate for th
 | Historical reference | Rate referenced | Context | Treatment under this notice |
 |---|---:|---|---|
 | Change of Scope Request 01 | $150 per hour | Cost basis for specified technical work under a related project document | Use only if the applicable agreement, scope, and approval basis support that rate |
-| Founder's EMS Vesting Schedule | $300 per hour | Fair-market reference in a founder/EMS governance context | Use only if the applicable governance instrument, valuation basis, and approval process support that rate |
+| Founder's EMS Vesting Schedule | $300 per hour | Fair-market reference in a founder/EMS governance context; the founder's full rate, divided equally between the contribution and the founder's investment | Use only if the applicable governance instrument, valuation basis, and approval process support that rate |
 
 Neither historical reference automatically establishes:
 
@@ -82,7 +84,7 @@ Any KTS document that assigns a dollar value to FTIS-001 hours must state all of
 
 Use this model language:
 
-> For the limited purpose of [purpose], KTS values [number] documented founder technical-investment hours at [rate or methodology], effective [date], based on [approval or source]. This amount is [classification] and is subject to [applicable agreement, funder rule, accounting treatment, or reviewer approval]. It does not establish a general company valuation, cash contribution, accounts receivable, debt obligation, or guaranteed eligible match.
+> For the limited purpose of [purpose], KTS values an estimated [number] founder technical-investment hours at [rate or methodology], effective [date], based on [approval or source]. This amount is [classification] and is subject to [applicable agreement, funder rule, accounting treatment, or reviewer approval]. It does not establish a general company valuation, cash contribution, accounts receivable, debt obligation, or guaranteed eligible match.
 
 ## Use by external reviewers
 
@@ -107,7 +109,8 @@ KTS maintains this notice to ensure that its founder technical-investment record
 
 **Authorized representative:** Carrie Kidd  
 **For:** Kidd's Technical Services, LLC  
-**Date:** August 20, 2026
+**Signature:** __________________________  
+**Date:** __________________________
 
 ---
 
