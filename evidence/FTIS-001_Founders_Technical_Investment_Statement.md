@@ -15,7 +15,7 @@
 
 ## 1. Purpose
 
-This statement records the founder's documented non-cash technical investment in the systems, documentation, architecture, and intellectual-property foundation associated with the Artificial Learning & Location Intelligence System (ALLIS) and related Kidd's Technical Services work.
+This statement records the founder's estimated non-cash technical investment in the systems, documentation, architecture, and intellectual-property foundation associated with the Artificial Learning & Location Intelligence System (ALLIS) and related Kidd's Technical Services work.
 
 KTS maintains this statement to support intellectual-property provenance, business planning, due diligence, and review of founder-contributed work. It is not an invoice, a payroll record, a request for payment, a cash-balance statement, or an independently audited business valuation.
 
@@ -127,7 +127,7 @@ I understand that this statement records non-cash founder labor and does not, by
 
 | Version | Date | Change |
 |---|---|---|
-| 1.0 | August 20, 2026 | First attested version: 6,067.5 hours, March 23, 2025–May 14, 2026, with no dollar value assigned. [Signed version 1.0](https://github.com/kiddstechnical/Kidds-Technical-Services/blob/10a14e35a8860684aba89ea03cd00ad37edac153/evidence/FTIS-001_Founders_Technical_Investment_Statement.md) |
+| 1.0 | August 20, 2026 | First attested version: 6,067.5 hours, March 23, 2025–May 14, 2026, with no dollar value assigned. [Read version 1.0](https://github.com/kiddstechnical/Kidds-Technical-Services/blob/10a14e35a8860684aba89ea03cd00ad37edac153/evidence/FTIS-001_Founders_Technical_Investment_Statement.md) |
 | 1.1 (draft) | Prepared January 1, 2027 | Covered period extended to December 10, 2026; hours revised to 9,303 and described as an estimate; $150 investment share of the $300 rate stated; return deferred until after the Phase 4 handover |
 
 KTS will revise this document only through a dated version update. Any future revision must identify the changed covered period, revised hours, changed valuation treatment, or updated legal/accounting status. The detailed technical-work ledger remains the controlling source record for individual time entries.
