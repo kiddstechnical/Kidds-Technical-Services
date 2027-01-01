@@ -5,10 +5,10 @@
 **Document number:** FTIS-001  
 **Document owner:** Kidd's Technical Services, LLC (KTS)  
 **Founder:** Carrie Kidd  
-**Version:** 1.0  
-**Status:** Controlled evidence record; subject to legal, accounting, funder, and counterparty review where applicable  
-**Effective date:** August 20, 2026  
-**Covered work period:** March 23, 2025–May 14, 2026  
+**Version:** 1.1 (draft)  
+**Status:** Draft update pending founder signature; version 1.0, dated August 20, 2026, is the last attested version. Subject to legal, accounting, funder, and counterparty review where applicable  
+**Effective date:** On founder signature  
+**Covered work period:** March 23, 2025–December 10, 2026  
 **Related records:** KTS detailed technical-work ledger; KTS/Harmony for Hope Master Services Agreement; applicable Statements of Work; related-party and conflict-of-interest records
 
 ---
@@ -40,9 +40,11 @@ For the covered work period, KTS records the following founder technical investm
 
 | Measure | Amount |
 |---|---:|
-| Documented founder technical-investment hours | 6,067.5 hours |
-| Covered work period | March 23, 2025–May 14, 2026 |
+| Documented founder technical-investment hours | 9,303 hours |
+| Covered work period | March 23, 2025–December 10, 2026 |
 | Cash compensation paid for the documented contribution | $0.00 |
+
+The [detailed timesheet](https://github.com/H4HWV2011/msjarvis-public-docs/blob/main/docs/KTS-detailed_timesheet_2025-2026.md) is the source for these hours. The total continues to grow, and the fullest and most recent timesheet controls. The 1,408 hours after September 10, 2026 are founder-reported and await corroboration.
 
 The documented hours represent founder-contributed labor. They do not establish that any customer, nonprofit, funder, or other counterparty owes KTS or the founder payment for those hours.
 
@@ -56,7 +58,21 @@ Where Harmony for Hope, Inc. or another partner uses KTS technology or receives 
 
 ## 5. Valuation treatment
 
-The 6,067.5 documented hours are a factual record of founder labor. Any dollar valuation assigned to those hours is purpose-specific and must be assessed under the applicable agreement, accounting treatment, funding rules, tax rules, and legal review.
+The founder's rate is $300 per hour. Each hour is divided into two equal shares:
+
+| Share of each hour | Rate | Hours | Value |
+|---|---:|---:|---:|
+| Founder's investment | $150 | 9,303 | **$1,395,450** |
+| Contribution to Harmony for Hope, Inc. | $150 | 9,303 | $1,395,450 |
+| Total | $300 | 9,303 | $2,790,900 |
+
+> For the limited purpose of recording founder capital, KTS values 9,303 documented founder technical-investment hours at $150 per hour, effective on founder signature, based on the founder's $300 hourly rate and equal split. This amount is contributed founder labor and is subject to the Founder Capital Instrument Agreement, accounting treatment and reviewer approval. It does not establish a general company valuation, cash contribution, accounts receivable, debt obligation, or guaranteed eligible match.
+
+### Timing of any return
+
+The founder has agreed to wait until the Phase 4 handover of MountainShares to its member association (the DUNA) is complete. Any return on the founder's investment then comes from KTS, as a set percentage paid over a period of time, under an executed Founder Capital Instrument Agreement. It is not paid as a lump sum.
+
+The 9,303 documented hours are a factual record of founder labor. Any dollar valuation assigned to those hours is purpose-specific and must be assessed under the applicable agreement, accounting treatment, funding rules, tax rules, and legal review.
 
 KTS may use an approved valuation methodology in a specific context, such as a statement of work, grant match analysis, founder-capital record, financing package, or accounting review. KTS will identify the method, rate, effective date, purpose, and approval basis in the document that uses a dollar valuation.
 
@@ -97,15 +113,21 @@ This document is intended as a controlled evidence record and business-planning 
 
 I attest that, to the best of my knowledge, the hours summarized in this statement are derived from the KTS detailed technical-work ledger for the covered period and reflect founder-contributed technical work associated with the ALLIS platform and related KTS foundational materials.
 
-I understand that this statement records non-cash founder labor and does not, by itself, create a payment obligation, assign a dollar valuation, or authorize any transaction.
+I understand that this statement records non-cash founder labor and does not, by itself, create a payment obligation or authorize any transaction, and that its dollar figures are limited to the purpose stated in Section 5.
 
 
 **Founder:** Carrie Kidd  
 **For:** Kidd's Technical Services, LLC  
-**Date:** August 20, 2026
+**Signature:** __________________________  
+**Date:** __________________________
 
 ---
 
 ## Document-control note
+
+| Version | Date | Change |
+|---|---|---|
+| 1.0 | August 20, 2026 | First attested version: 6,067.5 hours, March 23, 2025–May 14, 2026, with no dollar value assigned |
+| 1.1 (draft) | Prepared January 1, 2027 | Covered period extended to December 10, 2026; hours revised to 9,303; $150 investment share of the $300 rate stated; return deferred until after the Phase 4 handover |
 
 KTS will revise this document only through a dated version update. Any future revision must identify the changed covered period, revised hours, changed valuation treatment, or updated legal/accounting status. The detailed technical-work ledger remains the controlling source record for individual time entries.
